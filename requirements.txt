@@ -1,0 +1,1 @@
+# PocketAI starter uses Python standard library; no pip packages required.
